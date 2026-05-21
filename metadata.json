@@ -1,0 +1,6 @@
+{
+  "name": "SmartMeasure Pro",
+  "description": "Advanced offline-first scientific calculator, measurement toolkit, and unit converter with a futuristic cyberpunk interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
