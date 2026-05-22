@@ -194,7 +194,6 @@ class SmartMeasureViewModel(application: Application) : AndroidViewModel(applica
                 NumberSystem.OCT -> programmerInput.value.toLong(8)
                 NumberSystem.DEC -> programmerInput.value.toLong(10)
                 NumberSystem.HEX -> programmerInput.value.toLong(16)
-                else -> 0L
             }
         } catch (e: Exception) {
             0L
@@ -223,7 +222,6 @@ class SmartMeasureViewModel(application: Application) : AndroidViewModel(applica
                     NumberSystem.OCT -> key in "01234567"
                     NumberSystem.DEC -> key in "0123456789"
                     NumberSystem.HEX -> key in "0123456789ABCDEF"
-                    else -> false
                 }
                 if (allowed) {
                     if (cur == "0") programmerInput.value = key
@@ -239,7 +237,6 @@ class SmartMeasureViewModel(application: Application) : AndroidViewModel(applica
             NumberSystem.OCT -> java.lang.Long.toOctalString(decVal).uppercase()
             NumberSystem.DEC -> decVal.toString()
             NumberSystem.HEX -> java.lang.Long.toHexString(decVal).uppercase()
-            else -> decVal.toString()
         }
     }
 
@@ -263,7 +260,6 @@ class SmartMeasureViewModel(application: Application) : AndroidViewModel(applica
                 NumberSystem.OCT -> str.toLong(8).toString()
                 NumberSystem.DEC -> str.toLong(10).toString()
                 NumberSystem.HEX -> str.toLong(16).toString()
-                else -> "0"
             }
         } catch (e: Exception) { "0" }
     }

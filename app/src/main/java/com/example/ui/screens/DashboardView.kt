@@ -223,7 +223,7 @@ fun SystemDiagnosticsWidget() {
     LaunchedEffect(Unit) {
         while (true) {
             systemTime = formatter.format(Date())
-            kotlinx.coroutines.delay(200)
+            kotlinx.coroutines.delay(1000)
         }
     }
 
